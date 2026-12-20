@@ -1,0 +1,27 @@
+{% extends "canteen/base.html" %}
+{% block content %}
+<section class="hero">
+    <p class="eyebrow">QUICK • EASY • CONVENIENT</p>
+    <h1>Your campus food, ready when you are.</h1>
+    <p>Choose your favourite canteen food and place your order before pickup.</p>
+    <a class="button" href="{% url 'place_order' %}">Order Now</a>
+</section>
+<div class="section-heading">
+    <div><p class="eyebrow">TODAY'S MENU</p><h2>Available Food Items</h2></div>
+</div>
+<div class="food-grid">
+{% for food in foods %}
+    <article class="food-card">
+        <div class="food-icon">🥪</div>
+        <h3>{{ food.name }}</h3>
+        <p>{{ food.description|default:"Freshly prepared at the college canteen." }}</p>
+        <div class="food-bottom"><strong>₹{{ food.price }}</strong><a href="{% url 'place_order' %}">Pre-order</a></div>
+    </article>
+{% empty %}
+    <div class="empty">
+        <h3>Menu is not available yet</h3>
+        <p>Add food items through the Django admin panel to display them here.</p>
+    </div>
+{% endfor %}
+</div>
+{% endblock %}

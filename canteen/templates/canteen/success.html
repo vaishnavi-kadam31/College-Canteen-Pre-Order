@@ -1,0 +1,18 @@
+{% extends "canteen/base.html" %}
+{% block content %}
+<section class="success-card">
+    <div class="success-icon">✓</div>
+    <p class="eyebrow">ORDER RECEIVED</p>
+    <h1>Thank you, {{ order.student_name }}!</h1>
+    <p>Your pre-order has been recorded successfully.</p>
+    <div class="receipt">
+        <p><span>Order number</span><strong>#{{ order.id }}</strong></p>
+        <p><span>Food item</span><strong>{{ order.food_item.name }}</strong></p>
+        <p><span>Quantity</span><strong>{{ order.quantity }}</strong></p>
+        <p><span>Pickup time</span><strong>{{ order.pickup_time }}</strong></p>
+        <p><span>Total amount</span><strong>₹{{ order.total_price }}</strong></p>
+        <p><span>Order status</span><strong>{{ order.status }}</strong></p>
+    </div>
+    <a class="button" href="{% url 'home' %}">Back to Menu</a>
+</section>
+{% endblock %}

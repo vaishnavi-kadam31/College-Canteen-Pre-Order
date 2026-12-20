@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College Canteen Pre-Order</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'canteen/style.css' %}">
+</head>
+<body>
+<header>
+    <nav class="nav">
+        <a class="brand" href="{% url 'home' %}">🍽 College Canteen</a>
+        <a class="nav-button" href="{% url 'place_order' %}">Pre-Order Food</a>
+    </nav>
+</header>
+<main>{% block content %}{% endblock %}</main>
+<footer>College Canteen Pre-Order System | Mini Project</footer>
+</body>
+</html>

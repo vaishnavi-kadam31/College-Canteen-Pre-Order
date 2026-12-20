@@ -1,0 +1,13 @@
+{% extends "canteen/base.html" %}
+{% block content %}
+<section class="form-wrap">
+    <p class="eyebrow">PLACE YOUR ORDER</p>
+    <h1>Pre-Order Food</h1>
+    <p class="muted">Enter your details and choose an available food item.</p>
+    <form method="post">
+        {% csrf_token %}
+        {{ form.as_p }}
+        <button class="button" type="submit">Confirm Order</button>
+    </form>
+</section>
+{% endblock %}

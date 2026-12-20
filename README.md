@@ -79,3 +79,13 @@ Replace `YOUR_GITHUB_REPOSITORY_URL` with your own repository URL.
 
 ## Learning project note
 This is a basic demonstration project. It does not include online payments, student login, live stock management or automated order notifications. Use sample student details in screenshots; do not publish real private contact information.
+## Project Update
+
+The College Canteen Pre-Order system helps students order food online from the college canteen.
+
+### Main Features
+- Student registration and login.
+- View available food items.
+- Place food orders in advance.
+- Manage and track orders.
+- Simplify the canteen ordering process
